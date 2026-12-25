@@ -1,0 +1,13 @@
+{
+  "clinical": [
+    "clinical_age",
+    "clinical_bmi",
+    "clinical_protocol"
+  ],
+  "qc": [
+    "qc_focus_score"
+  ],
+  "phase": [
+    "phase_time_early"
+  ]
+}
